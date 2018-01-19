@@ -14,26 +14,3 @@ Check out the [full documentation](https://github.com/IndigoDomotics/Indigo-Bett
 BetterEmail works totally independent of the email system built into Indigo.  It is recommended that you DO NOT use Indigo's email scanning on the same email account you'll be using BetterEmail to scan.  Setting up the same email for sending from Indigo and BetterEmail is OK.
 
 Create BetterEmail devices for each SMTP, IMAP, and POP account you'll be using.  In general, you'll create an SMTP and either an IMAP or a POP device for the email account.  Creating both POP and IMAP devices for the same account is NOT supported.
-
-
-### Broadcast Messages
-
-    MessageType: messageReceived 
-    Returns dictionary:
-    {
-    	'messageFrom':  	<text string>,
-		'messageTo': 		<text string>,
-		'messageSubject': 	<text string>,
-		'messageText': 		<text string>
-	}
-
-    MessageType: messageSent
-    Returns dictionary:
-    {
-    	'messageFrom':  	<text string>,
-		'messageTo': 		<text string>,
-		'messageSubject': 	<text string>,
-		'messageText': 		<text string>
-	}
-
-**PluginID**: com.flyingdiver.indigoplugin.betteremail
