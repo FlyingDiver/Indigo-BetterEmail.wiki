@@ -1,4 +1,3 @@
-### Broadcast Messages
 
     MessageType: messageReceived 
     Returns dictionary:
