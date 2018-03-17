@@ -15,4 +15,10 @@ Check out the [full documentation](https://github.com/IndigoDomotics/Indigo-Bett
 
 BetterEmail works totally independent of the email system built into Indigo.  It is recommended that you DO NOT use Indigo's email scanning on the same email account you'll be using BetterEmail to scan.  Setting up the same email for sending from Indigo and BetterEmail is OK.
 
-Create BetterEmail devices for each SMTP, IMAP, and POP account you'll be using.  In general, you'll create an SMTP and either an IMAP or a POP device for the email account.  Creating both POP and IMAP devices for the same account is NOT supported.
+To send emails, create a BetterEmail "Send Email" action.  You will need to specify the SMTP server device to use.  The destination "Email To" and Subject are also required.  CC and BCC recipients are optional.
+
+The message body can be plain text or HTML.
+
+Attachments are also supported.  The name should be a fully qualified pathname visible to Indigo on your Indigo server (or mounted file share).  Multiple attachments are supported.  The plugin does not enforce any size limits on the generated email message, but your SMTP server might.
+
+All text fields in the "Send Email" action dialog support Indigo's variable and device state substitution system.  Use the format "%%v:12345%%" for variables and "%%d:12345:stateID%%" for device states.
