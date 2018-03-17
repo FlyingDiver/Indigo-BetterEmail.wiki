@@ -22,3 +22,7 @@ The message body can be plain text or HTML.
 Attachments are also supported.  The name should be a fully qualified pathname visible to Indigo on your Indigo server (or mounted file share).  Multiple attachments are supported.  The plugin does not enforce any size limits on the generated email message, but your SMTP server might.
 
 All text fields in the "Send Email" action dialog support Indigo's variable and device state substitution system.  Use the format "%%v:12345%%" for variables and "%%d:12345:stateID%%" for device states.
+
+### Bug Reports and Feature Requests
+
+Please use the [GitHub Issues System](https://github.com/FlyingDiver/Indigo-BetterEmail/issues) for bug reports or feature requests.  The [BetterEmail Forum](http://forums.indigodomo.com/viewforum.php?f=211) should be used for general usage questions.
