@@ -11,7 +11,7 @@ So, for a top level mailbox called "Processed", the most probable names to put i
 To provide some hints that might help determine the correct naming, if the plugin logging is set to "Detailed Debugging Messages" it will query the IMAP server for the list of names of the top-level mailboxes.  The log will show something like this:
 
 ```
-  Better Email Threaddebug        Indigo GMX IMAP: Mailbox list:
+   Better Email Threaddebug        Indigo GMX IMAP: Mailbox list:
    Better Email Threaddebug        Indigo GMX IMAP:    Mailbox: (\Drafts \NoInferiors) "/" Drafts
    Better Email Threaddebug        Indigo GMX IMAP:    Mailbox: (\HasNoChildren) "/" INBOX
    Better Email Threaddebug        Indigo GMX IMAP:    Mailbox: (\NoInferiors) "/" OUTBOX
@@ -20,3 +20,5 @@ To provide some hints that might help determine the correct naming, if the plugi
    Better Email Threaddebug        Indigo GMX IMAP:    Mailbox: (\Junk \NoInferiors) "/" Spam
    Better Email Threaddebug        Indigo GMX IMAP:    Mailbox: (\Trash \HasNoChildren) "/" Trash
 ```
+
+The "/" specifies that the delimiter between name parts is "/".
