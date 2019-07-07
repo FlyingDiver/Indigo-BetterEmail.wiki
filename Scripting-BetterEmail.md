@@ -8,3 +8,21 @@ Be sure to put in the correct email address and the deviceID for a BetterEmail S
         return
 
     sendAlertEmail("Test Alert", "This is only a test")
+
+```
+There are additional optional properties you can include:
+
+props = {   
+    'emailTo': 'address1, address2', 
+    'emailCC': 'address3, address4', 
+    'emailBCC': 'address5, address6', 
+    'emailSubject': 'Message Subject', 
+    'emailAttachments': 'file1, file2, file3', 
+    'emailMessage': 'Message text'
+}
+
+bePlugin = indigo.server.getPlugin("com.flyingdiver.indigoplugin.betteremail")
+if bePlugin.isEnabled():
+    bePlugin.executeAction("sendEmail", deviceId=12345678, props=props)
+```
+        
