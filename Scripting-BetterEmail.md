@@ -9,9 +9,9 @@ Be sure to put in the correct email address and the deviceID for a BetterEmail S
 
     sendAlertEmail("Test Alert", "This is only a test")
 
-```
 There are additional optional properties you can include:
 
+```
 props = {   
     'emailTo': 'address1, address2', 
     'emailCC': 'address3, address4', 
