@@ -18,6 +18,7 @@ props = {
     'emailBCC': 'address5, address6', 
     'emailSubject': 'Message Subject', 
     'emailAttachments': 'file1, file2, file3', 
+    'emailFormat': 'plain'   (or 'html')
     'emailMessage': 'Message text'
 }
 
